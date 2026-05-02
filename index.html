@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumilee - Software House for Modern Business</title>
+    <meta name="description" content="Lumilee - We build websites, data solutions, and AI-powered software to grow your business.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <svg viewBox="0 0 40 40" class="logo-icon">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#FF2D92"/>
+                            <stop offset="100%" stop-color="#E91E8C"/>
+                        </linearGradient>
+                    </defs>
+                    <polygon points="20,2 38,11 38,29 20,38 2,29 2,11" fill="url(#logoGrad)"/>
+                    <path d="M14 28V12h3.5l5.5 10.5V12H27v16h-3.5L18 17.5V28z" fill="white"/>
+                </svg>
+                <span class="logo-text">lumilee</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Layanan</a>
+                <a href="#projects" class="nav-link">Proyek</a>
+                <a href="#testimonials" class="nav-link">Testimoni</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <div class="hero-blob blob-1"></div>
+                <div class="hero-blob blob-2"></div>
+                <div class="hero-blob blob-3"></div>
+            </div>
+            <div class="container hero-content">
+                <h1 class="hero-title">
+                    <span class="word">We</span>
+                    <span class="word">Build</span>
+                    <span class="word">Digital</span>
+                    <span class="word gradient-text">Experiences</span>
+                </h1>
+                <p class="hero-subtitle">From stunning websites to intelligent AI agents, we craft software that drives your business forward.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Lihat Portfolio</a>
+                    <a href="#contact" class="btn btn-outline">Hubungi Kami</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">30+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Layanan Kami</span>
+                    <h2 class="section-title">Everything you need to scale</h2>
+                    <p class="section-desc">We provide end-to-end software solutions tailored for modern businesses.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <rect x="4" y="8" width="40" height="28" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <path d="M4 16h40" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="10" cy="12" r="1.5" fill="currentColor"/>
+                                <circle cx="16" cy="12" r="1.5" fill="currentColor"/>
+                                <path d="M12 24h8M12 30h16M12 36h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M32 24l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="service-desc">High-performance websites, web apps, e-commerce platforms, and company profiles that convert visitors into customers.</p>
+                        <ul class="service-list">
+                            <li>Website Aplikasi</li>
+                            <li>E-Commerce</li>
+                            <li>Company Profile</li>
+                            <li>Landing Page</li>
+                        </ul>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <ellipse cx="24" cy="12" rx="18" ry="6" stroke="currentColor" stroke-width="2"/>
+                                <path d="M6 12v12c0 3.314 8.059 6 18 6s18-2.686 18-6V12" stroke="currentColor" stroke-width="2"/>
+                                <path d="M6 24v12c0 3.314 8.059 6 18 6s18-2.686 18-6V24" stroke="currentColor" stroke-width="2"/>
+                                <path d="M24 18v12M18 21h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Data Processing</h3>
+                        <p class="service-desc">Transform raw data into actionable insights. We clean, analyze, and visualize your data for better decision-making.</p>
+                        <ul class="service-list">
+                            <li>Data Cleaning</li>
+                            <li>Data Analysis</li>
+                            <li>Data Visualization</li>
+                            <li>Report Automation</li>
+                        </ul>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/>
+                                <path d="M24 12v6M24 30v6M12 24h6M30 24h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="24" cy="24" r="2" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Machine Learning</h3>
+                        <p class="service-desc">Build intelligent systems that learn and improve. From predictive models to recommendation engines.</p>
+                        <ul class="service-list">
+                            <li>Predictive Analytics</li>
+                            <li>Classification Models</li>
+                            <li>NLP & Text Analysis</li>
+                            <li>Recommendation Systems</li>
+                        </ul>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <rect x="8" y="6" width="32" height="36" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <path d="M16 14h16M16 20h16M16 26h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="34" cy="34" r="8" stroke="currentColor" stroke-width="2"/>
+                                <path d="M31 37l4-4 2 2-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">AI Agents</h3>
+                        <p class="service-desc">Deploy autonomous AI agents to automate workflows, handle customer service, and boost productivity.</p>
+                        <ul class="service-list">
+                            <li>Customer Service Bot</li>
+                            <li>Task Automation</li>
+                            <li>AI Integration</li>
+                            <li>Custom AI Solutions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Portfolio Kami</span>
+                    <h2 class="section-title">Recent Projects</h2>
+                    <p class="section-desc">A glimpse of what we've built for our amazing clients.</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <div class="project-image-bg" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                            <div class="project-overlay">
+                                <span class="project-category">E-Commerce Platform</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">StyleHub Indonesia</h3>
+                            <p class="project-desc">Full-featured e-commerce platform for a fashion startup. Includes inventory management, payment gateway integration, and mobile-first design.</p>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>PostgreSQL</span>
+                                <span>Midtrans</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <div class="project-image-bg" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                            <div class="project-overlay">
+                                <span class="project-category">Data Dashboard</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Metrics Analytics</h3>
+                            <p class="project-desc">Real-time analytics dashboard for a logistics company. Processes 50K+ daily shipments with predictive delivery time estimation.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>TensorFlow</span>
+                                <span>React</span>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <div class="project-image-bg" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                            <div class="project-overlay">
+                                <span class="project-category">AI Customer Service</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">BantuChat AI</h3>
+                            <p class="project-desc">Intelligent chatbot system for a fintech company handling 10K+ daily conversations with 94% customer satisfaction rate.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>GPT-4 API</span>
+                                <span>FastAPI</span>
+                                <span>WhatsApp API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="projects-cta reveal">
+                    <a href="#contact" class="btn btn-outline">Mulai Proyek Anda</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Testimoni</span>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                    <p class="section-desc">Don't just take our word for it — hear from businesses we've helped grow.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-quote">
+                            <svg viewBox="0 0 32 32" class="quote-icon">
+                                <path d="M10 8c-3.3 0-6 2.7-6 6v10h10V14H8c0-1.1.9-2 2-2V8zm14 0c-3.3 0-6 2.7-6 6v10h10V14h-6c0-1.1.9-2 2-2V8z" fill="currentColor"/>
+                            </svg>
+                            <p>Lumilee delivered our e-commerce platform in just 3 weeks. The attention to detail and post-launch support has been exceptional. Sales increased 40% in the first month!</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                                <span>AR</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Andreas Rahmat</span>
+                                <span class="author-role">CEO, StyleHub Indonesia</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-quote">
+                            <svg viewBox="0 0 32 32" class="quote-icon">
+                                <path d="M10 8c-3.3 0-6 2.7-6 6v10h10V14H8c0-1.1.9-2 2-2V8zm14 0c-3.3 0-6 2.7-6 6v10h10V14h-6c0-1.1.9-2 2-2V8z" fill="currentColor"/>
+                            </svg>
+                            <p>The AI chatbot Lumilee built handles 70% of our customer inquiries automatically. Our team can now focus on higher-value tasks. ROI achieved in just 2 months.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                                <span>DW</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Diana Wijaya</span>
+                                <span class="author-role">COO, BantuFin Tech</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-quote">
+                            <svg viewBox="0 0 32 32" class="quote-icon">
+                                <path d="M10 8c-3.3 0-6 2.7-6 6v10h10V14H8c0-1.1.9-2 2-2V8zm14 0c-3.3 0-6 2.7-6 6v10h10V14h-6c0-1.1.9-2 2-2V8z" fill="currentColor"/>
+                            </svg>
+                            <p>Our logistics dashboard processes 50K+ shipments daily with real-time tracking. The ML predictions for delivery times are remarkably accurate. Best tech investment we've made.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                                <span>BP</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Budi Pratama</span>
+                                <span class="author-role">CTO, Logistik Nusantara</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Hubungi Kami</span>
+                    <h2 class="section-title">Let's Build Something Great</h2>
+                    <p class="section-desc">Ready to start your project? We'd love to hear from you.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <div class="contact-method">
+                            <div class="contact-icon whatsapp">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="contact-label">WhatsApp</span>
+                                <a href="https://wa.me/6281234567890?text=Halo%20Lumilee%2C%20saya%20tertarik%20dengan%20layanan%20Anda." target="_blank" class="contact-value">+62 812 3456 7890</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon email">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="M22 6l-10 7L2 6"/>
+                                </svg>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:hello@lumilee.dev?subject=Project%20Inquiry" class="contact-value">hello@lumilee.dev</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon location">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                                    <circle cx="12" cy="9" r="2.5"/>
+                                </svg>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Jakarta, Indonesia</span>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Lumilee%2C%20saya%20tertarik%20dengan%20layanan%20Anda." target="_blank" class="btn btn-whatsapp-full">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                            Chat WhatsApp Sekarang
+                        </a>
+                    </div>
+                    <form class="contact-form reveal" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama</label>
+                            <input type="text" id="name" name="name" placeholder="Nama lengkap Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="email@contoh.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="project">Jenis Project</label>
+                            <select id="project" name="project" required>
+                                <option value="">Pilih layanan</option>
+                                <option value="web">Web Development</option>
+                                <option value="data">Data Processing</option>
+                                <option value="ml">Machine Learning</option>
+                                <option value="ai">AI Agents</option>
+                                <option value="other">Lainnya</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Ceritakan tentang project Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg viewBox="0 0 40 40" class="logo-icon">
+                            <defs>
+                                <linearGradient id="logoGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#FF2D92"/>
+                                    <stop offset="100%" stop-color="#E91E8C"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="20,2 38,11 38,29 20,38 2,29 2,11" fill="url(#logoGradFooter)"/>
+                            <path d="M14 28V12h3.5l5.5 10.5V12H27v16h-3.5L18 17.5V28z" fill="white"/>
+                        </svg>
+                        <span class="logo-text">lumilee</span>
+                    </a>
+                    <p class="footer-tagline">Building digital experiences that drive business growth.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Layanan</h4>
+                        <a href="#services">Web Development</a>
+                        <a href="#services">Data Processing</a>
+                        <a href="#services">Machine Learning</a>
+                        <a href="#services">AI Agents</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#projects">Portfolio</a>
+                        <a href="#testimonials">Testimoni</a>
+                        <a href="#contact">Kontak</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <a href="https://wa.me/6281234567890" target="_blank">WhatsApp</a>
+                        <a href="mailto:hello@lumilee.dev">Email</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Lumilee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
